@@ -16,10 +16,15 @@ Nosso sistema surge como uma solução tecnológica capaz de organizar e gerenci
 <p>Kaique Gabriel da Silva Paiva</p>
 <p>Luiz Miguel de Lira Sá</p>
 
-
 ## Orientador
 
 Clóvis Lemos Tavares
+
+## Certificação
+
+Aplicação reconhecida como "Projeto de Destaque" pela PUC-MG
+
+<img width="1000" height="600" alt="Projeto Destaque - 1 Periodo" src="https://github.com/user-attachments/assets/e93008d5-a0cb-4f94-bd7f-4ef47bf0e91e" />
 
 # Documentação
 
